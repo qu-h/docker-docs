@@ -1,0 +1,12 @@
+
+# --- quh standard ignores ---
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+.DS_Store
+.env
+.env.json
+*.pem
+.phpunit.result.cache
+/.phpunit.cache/
